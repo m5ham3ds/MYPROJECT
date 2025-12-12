@@ -1,0 +1,76 @@
+/* قسم المهارات */
+.skills-preview {
+    background: var(--bg-primary);
+}
+
+/* شبكة عرض المهارات */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+/* بطاقة فئة المهارة */
+.skill-category {
+    background: var(--bg-secondary);
+    padding: 2.5rem;
+    border-radius: var(--radius-lg);
+    text-align: center;
+    border: 1px solid var(--border-color);
+    transition: var(--transition);
+}
+
+.skill-category:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lg);
+}
+
+/* أيقونة المهارة */
+.skill-icon {
+    width: 80px;
+    height: 80px;
+    background: var(--primary-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    color: #fff;
+    font-size: 2rem;
+}
+
+/* عنوان الفئة */
+.skill-category h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--text-primary);
+}
+
+/* وصف المهارة */
+.skill-category p {
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+/* قائمة المهارات */
+.skill-list {
+    list-style: none;
+    text-align: right;
+}
+
+.skill-list li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-secondary);
+}
+
+.skill-list li:last-child {
+    border-bottom: none;
+}
+
+/* زر "عرض المزيد" */
+.view-all {
+    text-align: center;
+    margin-top: 3rem;
+}
